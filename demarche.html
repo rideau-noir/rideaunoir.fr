@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La démarche · f/LAB</title>
+<meta name="description" content="Pourquoi f/LAB : un cours photo honnête, sans jargon ni matériel miracle, par un passionné de photo animalière.">
+<meta property="og:title" content="La démarche · f/LAB">
+<meta property="og:description" content="Pourquoi f/LAB : un cours photo honnête, sans jargon ni matériel miracle, par un passionné de photo animalière.">
+<meta property="og:image" content="img/partage.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="haut">
+  <a class="logo" href="index.html"><svg class="diaph" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/>
+<g><line x1="29.4" y1="20.0" x2="33.0" y2="30.9"/><line x1="24.7" y1="28.1" x2="17.1" y2="36.7"/><line x1="15.3" y1="28.1" x2="4.0" y2="25.8"/><line x1="10.6" y1="20.0" x2="7.0" y2="9.1"/><line x1="15.3" y1="11.9" x2="22.9" y2="3.3"/><line x1="24.7" y1="11.9" x2="36.0" y2="14.2"/><polygon points="29.4,20.0 24.7,28.1 15.3,28.1 10.6,20.0 15.3,11.9 24.7,11.9"/></g></svg><span><b>f/</b>LAB</span></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" onclick="document.body.classList.toggle('menu-ouvert');this.setAttribute('aria-expanded',document.body.classList.contains('menu-ouvert'))"><i></i><i></i></button>
+  <nav><a href="index.html">Accueil</a><a href="galerie.html">Galerie</a><a href="fiches.html">Fiches réflexes</a><a href="episodes.html">Épisodes</a><a href="demarche.html" aria-current=page>La démarche</a><a class="insta" href="https://www.instagram.com/rideau.noir/" rel="me">@rideau.noir</a></nav>
+</header>
+<main>
+<section class="titre-page">
+  <p class="sur mono">LA DÉMARCHE</p>
+  <h1>Pourquoi <span class="cyan">f/LAB</span> ?</h1>
+  <p class="chapeau">J’ai commencé la photo animalière à la retraite, il y a quatre ans. Les tutos étaient trop compliqués, pleins de jargon et de matériel à acheter. f/LAB, ce sont ceux que j’aurais aimé trouver.</p>
+</section><section class="principes">
+  <div><h3>La prise de vue d’abord</h3><p>Le développement révèle ce que le capteur a enregistré. Il ne l’invente pas.</p></div>
+  <div><h3>Pas de matériel miracle</h3><p>Il n’y a pas de « meilleur » boîtier partout. Je donne des questions à se poser, jamais un modèle à acheter. Rien à vendre, aucun lien sponsorisé.</p></div>
+  <div><h3>L’animal avant la photo</h3><p>Pas de dérangement, pas d’appâtage présenté comme une astuce, et jamais le lieu d’une espèce sensible.</p></div>
+  <div><h3>L’honnêteté</h3><p>Je montre aussi les photos ratées qu’on garde pour le souvenir, et je dis ce qui a été corrigé.</p></div>
+  <div><h3>Pour tous les boîtiers</h3><p>Je photographie au Canon R7 et R5 II, mais je donne les équivalences Nikon, Sony et Fujifilm.</p></div>
+  <div><h3>Sans IA dans les photos</h3><p>Toutes les photos sont les miennes, jamais générées ni complétées par IA. L’IA sert seulement à dessiner quelques schémas.</p></div>
+</section><section class="avap-bloc">
+  <h2>Retoucher n’est pas tricher</h2>
+  <p>Glisse le curseur : à gauche, le fichier tel que le capteur l’a enregistré ; à droite, après développement. Lumière, couleurs, recadrage… mais aucun oiseau ajouté ni enlevé.</p>
+  <div class="avap coins" style="aspect-ratio:1600/1067;--pos:60%">
+    <img src="img/apres.jpg" alt="Guêpier après développement">
+    <div class="avap-avant"><img src="img/avant.jpg" alt="Guêpier, fichier d’origine"></div>
+    <span class="mono etq g">AVANT</span><span class="mono etq d">APRÈS</span>
+    <input type="range" min="0" max="100" value="60" aria-label="Comparer avant et après"
+      oninput="this.parentNode.style.setProperty('--pos',this.value+'%')">
+  </div>
+</section>
+</main>
+<footer class="bas">
+  <div><span class="mono">@rideau.noir · cours photo débutant</span></div>
+  <div class="mono petit">Toutes les photos sont des prises de vue de l’auteur, jamais générées par IA. © f/LAB 2026 · Reproduction interdite sans accord.</div>
+  <div><a class="bouton fin" href="https://www.instagram.com/rideau.noir/">Suivre sur Instagram</a></div>
+</footer>
+
+</body>
+</html>
