@@ -98,14 +98,20 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 .titre-page { padding: 64px 0 40px; }
 
 /* ---- fiches */
-.grille-fiches { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
-.grille-fiches.large { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); margin-bottom: 32px; }
+.grille-fiches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 24px; }
+.grille-fiches.large { grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); margin-bottom: 32px; }
 .fiche { display: block; text-decoration: none; background: var(--nuit2); border: 1px solid rgba(0, 229, 255, .18); border-radius: 4px; overflow: hidden; transition: border-color .2s, transform .2s; }
 .fiche:hover { border-color: var(--cyan); transform: translateY(-3px); }
 .fiche img { aspect-ratio: 4/5; object-fit: cover; width: 100%; }
 .fiche-pied { padding: 18px 20px 20px; }
 .fiche-pied h3 { margin: 6px 0 8px; }
 .fiche-pied p { color: #B7C5CF; font-size: 15px; }
+.fiche { min-width: 0; }
+.fiche > a { display: block; }
+.fiche-boutons { display: flex; flex-direction: column; gap: 10px; margin: 16px 0 10px; }
+.fiche-boutons .bouton { text-align: center; padding: 11px 14px; font-size: 17px; line-height: 1.15; white-space: normal; }
+.lien-a4 { display: block; color: var(--cyan); margin-bottom: 10px; }
+.lien-a4:hover { text-decoration: underline; }
 .note { color: var(--gris); margin-bottom: 72px; }
 .vide { color: var(--gris); padding: 40px 0 80px; }
 
@@ -145,7 +151,7 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 .visionneuse .fermer { position: absolute; top: 8px; right: 14px; height: auto; font-size: 44px; }
 
 /* ---- démarche */
-.principes { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; margin-bottom: 72px; }
+.principes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 24px; margin-bottom: 72px; }
 .principes > div { border-left: 3px solid var(--cyan); padding: 4px 0 4px 20px; }
 .principes p { color: #B7C5CF; margin: 0; }
 .avap-bloc { margin-bottom: 80px; }
