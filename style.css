@@ -110,6 +110,9 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 .fiche > a { display: block; }
 .fiche-boutons { display: flex; flex-direction: column; gap: 10px; margin: 16px 0 10px; }
 .fiche-boutons .bouton { text-align: center; padding: 11px 14px; font-size: 17px; line-height: 1.15; white-space: normal; }
+/* deux boutons indépendants : tous deux en contour, seul celui qu'on survole se remplit */
+.fiche-boutons .bouton { background: transparent; color: var(--cyan); }
+.fiche-boutons .bouton:hover, .fiche-boutons .bouton:focus-visible { background: var(--cyan); color: var(--nuit); }
 .lien-a4 { display: block; color: var(--cyan); margin-bottom: 10px; }
 .lien-a4:hover { text-decoration: underline; }
 .note { color: var(--gris); margin-bottom: 72px; }
