@@ -169,6 +169,12 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 /* ---- bas */
 .bas { border-top: 1px solid rgba(0, 229, 255, .15); padding: 32px max(24px, calc((100% - var(--large)) / 2 + 24px)); display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
 
+.boutons-bas { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact { padding: 8px 0 56px; }
+.contact h2 { margin-bottom: 10px; }
+.contact p { color: #B7C5CF; margin-bottom: 16px; }
+.contact .bouton { text-transform: none; }
+
 /* ---- téléphone */
 @media (max-width: 860px) {
   .tuile { flex-basis: calc(var(--r) * 180px); }
