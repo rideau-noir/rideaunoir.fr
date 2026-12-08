@@ -220,3 +220,11 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
   .fiche-page { grid-template-columns: 1fr; gap: 32px; }
   .fiche-aside { position: static; max-width: 420px; }
 }
+
+/* ---- page de l'appli Faune locale */
+.capture { margin: 0 0 56px; padding: 10px; }
+.capture img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 50px rgba(0, 0, 0, .55); }
+.capture figcaption { color: var(--gris); font-size: 13px; margin-top: 14px; }
+.capture-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.appli-trois { margin-bottom: 56px; }
+@media (max-width: 860px) { .capture-duo { grid-template-columns: 1fr; gap: 0; } }
