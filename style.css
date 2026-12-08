@@ -192,3 +192,31 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
   .grille-ep { grid-template-columns: repeat(2, 1fr); }
   .visionneuse { grid-template-columns: 40px 1fr 40px; }
 }
+
+/* ---- page d'une fiche réflexe */
+.fil { padding-top: 32px; }
+.fil a { color: var(--cyan); text-decoration: none; }
+.fiche-page + .rang, .fiche-page { margin-bottom: 56px; }
+.fiche-page { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 56px; align-items: start; }
+.fiche-page .titre-page { padding-top: 24px; }
+.texte-fiche { max-width: 700px; font-size: 18px; line-height: 1.65; color: #D5E0E8; }
+.texte-fiche h2 { font-size: 30px; margin: 1.6em 0 .5em; color: var(--blanc); }
+.texte-fiche h2:first-child { margin-top: 0; }
+.texte-fiche strong { color: var(--cyan); font-weight: 600; }
+.texte-fiche ul, .texte-fiche ol { padding-left: 1.3em; margin: 0 0 1em; }
+.texte-fiche li { margin-bottom: .45em; }
+.texte-fiche ol li::marker { color: var(--cyan); font-family: var(--mono); }
+.defi { margin-top: 40px; padding: 24px 28px; border: 1px solid var(--ambre); border-radius: 4px; }
+.defi .mono { color: var(--ambre); margin-bottom: 10px; }
+.defi p:last-child { margin: 0; }
+.fiche-aside { position: sticky; top: 24px; }
+.fiche-aside .fiche:hover { transform: none; }
+.carrousel-fiche { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 14px; }
+.carrousel-fiche img { width: 100%; height: auto; border-radius: 4px; border: 1px solid rgba(0, 229, 255, .15); }
+.voisins { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; padding-top: 20px; border-top: 1px solid rgba(0, 229, 255, .18); }
+.fiche-pied h3 a { text-decoration: none; }
+.fiche-pied > .lien { display: inline-block; margin-top: 4px; }
+@media (max-width: 900px) {
+  .fiche-page { grid-template-columns: 1fr; gap: 32px; }
+  .fiche-aside { position: static; max-width: 420px; }
+}
