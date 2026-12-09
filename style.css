@@ -228,3 +228,10 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 .capture-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .appli-trois { margin-bottom: 56px; }
 @media (max-width: 860px) { .capture-duo { grid-template-columns: 1fr; gap: 0; } }
+/* Page appli : téléchargement Mac / PC */
+.dl-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 24px; }
+.dl-carte { border: 1px solid rgba(0, 229, 255, .18); border-radius: 4px; padding: 22px 24px 10px; background: var(--nuit2); }
+.dl-carte h3 { margin: 0 0 4px; }
+.dl-carte .bouton { margin: 6px 0 4px; }
+.etapes { padding-left: 20px; line-height: 1.55; }
+.etapes li { margin-bottom: 8px; }
