@@ -240,3 +240,20 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 .bandeau-nouveau { display: block; margin: 28px 0 0; padding: 16px 20px; border: 1px solid var(--cyan); border-left-width: 4px; color: inherit; text-decoration: none; }
 .bandeau-nouveau .mono { display: block; color: var(--cyan); font-size: 13px; letter-spacing: .12em; margin-bottom: 6px; }
 .bandeau-nouveau:hover { background: rgba(0, 200, 255, .06); }
+
+/* ---- inscription aux nouvelles fiches (Brevo) */
+.abo { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px 48px; align-items: start; padding: 40px; margin: 0 0 72px; background: var(--nuit2); border: 1px solid rgba(0, 229, 255, .35); border-radius: 4px; }
+.abo h2 { margin: 6px 0 10px; }
+.abo p { color: #B7C5CF; margin: 0; }
+.abo-form label { display: block; color: var(--gris); margin-bottom: 8px; }
+.abo-ligne { display: flex; gap: 10px; flex-wrap: wrap; }
+.abo-ligne input { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 17px; padding: 12px 14px; color: var(--blanc); background: var(--nuit); border: 1px solid rgba(0, 229, 255, .35); border-radius: 4px; }
+.abo-ligne input:focus { outline: none; border-color: var(--cyan); }
+.abo-ligne .bouton { cursor: pointer; font: inherit; }
+.abo-ligne .bouton[disabled] { opacity: .5; cursor: wait; }
+.abo-piege { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.abo .abo-msg { margin-top: 12px; min-height: 0; }
+.abo .abo-msg.ok { color: var(--cyan); }
+.abo .abo-msg.ko { color: var(--ambre); }
+.abo .abo-rgpd { margin-top: 14px; font-size: 13px; color: var(--gris); line-height: 1.5; }
+@media (max-width: 860px) { .abo { grid-template-columns: 1fr; padding: 28px 22px; } }

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>f/LAB · fiches réflexes photo</title>
+  <link>https://rideaunoir.fr/fiches.html</link>
+  <atom:link href="https://rideaunoir.fr/flux.xml" rel="self" type="application/rss+xml"/>
+  <description>Une notion photo à la fois, sur de vraies photos : chaque nouvelle fiche réflexe gratuite du cours f/LAB.</description>
+  <language>fr</language>
+  <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Fiche réflexe 11 · RAW ou JPEG : lequel choisir quand on débute en photo ?</title>
+    <link>https://rideaunoir.fr/fiche-raw-ou-jpeg.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-raw-ou-jpeg.html</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Photo trop sombre ? En RAW, tu la sauves. Même photo, pas la même marge : ce qu&#x27;il faut savoir pour choisir entre RAW et JPEG.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f11.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f11.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 10 · Cadrage photo : 5 réflexes pour des photos qui respirent</title>
+    <link>https://rideaunoir.fr/fiche-cadrage-photo.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-cadrage-photo.html</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Ta photo étouffe ? C&#x27;est souvent le cadrage. Même photo, autre cadrage : 5 réflexes pour des photos qui respirent.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f10.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f10.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 9 · APS-C ou plein format : ce que change vraiment le facteur 1,6</title>
+    <link>https://rideaunoir.fr/fiche-apsc-plein-format.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-apsc-plein-format.html</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Ton R7 « rapproche » les oiseaux ? Pas vraiment : il recadre. APS-C ou plein format, chacun a son terrain.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f09.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f09.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 8 · Stabilisation d&#x27;image : combien de vitesses on gagne vraiment</title>
+    <link>https://rideaunoir.fr/fiche-stabilisation-image.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-stabilisation-image.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+    <description>La stabilisation te fait gagner 2 à 3 vitesses. Mais elle corrige ta main, pas le sujet.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f08.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f08.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 7 · Mesure de lumière et correction d&#x27;exposition : la fiche débutant</title>
+    <link>https://rideaunoir.fr/fiche-mesure-correction-exposition.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-mesure-correction-exposition.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Ton boîtier vise un gris moyen. La correction d&#x27;exposition règle ça en un geste.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f07.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f07.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 6 · Modes de prise de vue A+, P, Tv, Av, M, Fv : lequel choisir ?</title>
+    <link>https://rideaunoir.fr/fiche-modes-prise-de-vue.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-modes-prise-de-vue.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>6 lettres sur la molette. Chacune dit qui règle quoi : toi ou le boîtier. Et laquelle choisir.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f06.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f06.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 5 · Autofocus en photo animalière : One-Shot, Servo et zones AF</title>
+    <link>https://rideaunoir.fr/fiche-autofocus-photo-animaliere.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-autofocus-photo-animaliere.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Il bouge ? Ça choisit le mode. Où est-il ? Ça choisit la zone. La fiche pour ne plus rater l&#x27;œil.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f05.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f05.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 4 · Photo floue : trouver la cause en regardant ce qui est net</title>
+    <link>https://rideaunoir.fr/fiche-photo-floue.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-photo-floue.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Regarde ce qui est net : ça te donne le coupable. La fiche à garder pour ta prochaine sortie.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f04.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f04.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 3 · Le triangle d&#x27;exposition expliqué simplement : ouverture, vitesse, ISO</title>
+    <link>https://rideaunoir.fr/fiche-triangle-exposition.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-triangle-exposition.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Le triangle d&#x27;exposition : la fiche à garder pour ta prochaine sortie.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f03.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f03.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 2 · Lire l&#x27;histogramme en photo : la fiche simple pour débutant</title>
+    <link>https://rideaunoir.fr/fiche-histogramme-photo.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-histogramme-photo.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>L&#x27;histogramme, lu en 5 secondes. La fiche à garder pour ta prochaine sortie.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f02.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f02.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 1 · Bien exposer ses photos : la fiche exposition pour débutant</title>
+    <link>https://rideaunoir.fr/fiche-exposition-photo.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-exposition-photo.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>La fiche pour bien exposer tes photos, à garder pour ta prochaine sortie.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f01.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f01.jpg" medium="image" type="image/jpeg"/>
+  </item>
+</channel>
+</rss>
