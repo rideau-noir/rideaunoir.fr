@@ -235,3 +235,8 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 .dl-carte .bouton { margin: 6px 0 4px; }
 .etapes { padding-left: 20px; line-height: 1.55; }
 .etapes li { margin-bottom: 8px; }
+
+/* Bandeau « nouveau » (Carnet photo, Noël 2026) */
+.bandeau-nouveau { display: block; margin: 28px 0 0; padding: 16px 20px; border: 1px solid var(--cyan); border-left-width: 4px; color: inherit; text-decoration: none; }
+.bandeau-nouveau .mono { display: block; color: var(--cyan); font-size: 13px; letter-spacing: .12em; margin-bottom: 6px; }
+.bandeau-nouveau:hover { background: rgba(0, 200, 255, .06); }
