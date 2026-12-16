@@ -6,7 +6,16 @@
   <atom:link href="https://rideaunoir.fr/flux.xml" rel="self" type="application/rss+xml"/>
   <description>Une notion photo à la fois, sur de vraies photos : chaque nouvelle fiche réflexe gratuite du cours f/LAB.</description>
   <language>fr</language>
-  <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Fiche réflexe 13 · Balance des blancs : le réglage expliqué simplement aux débutants</title>
+    <link>https://rideaunoir.fr/fiche-balance-des-blancs.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-balance-des-blancs.html</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Ton cygne est bleu ? Ou orange ? La lumière a une couleur, et ton appareil doit la deviner. La balance des blancs sert à une chose : que le blanc reste blanc… ou que la lumière dorée reste dorée.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f13.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f13.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Fiche réflexe 11 · RAW ou JPEG : lequel choisir quand on débute en photo ?</title>
     <link>https://rideaunoir.fr/fiche-raw-ou-jpeg.html</link>
