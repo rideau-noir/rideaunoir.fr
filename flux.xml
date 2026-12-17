@@ -6,7 +6,16 @@
   <atom:link href="https://rideaunoir.fr/flux.xml" rel="self" type="application/rss+xml"/>
   <description>Une notion photo à la fois, sur de vraies photos : chaque nouvelle fiche réflexe gratuite du cours f/LAB.</description>
   <language>fr</language>
-  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Fiche réflexe 14 · La lumière en photo : heure dorée, contre-jour, ciel couvert (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-lumiere-photo.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-lumiere-photo.html</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Tes photos de midi sont plates ? Ce n&#x27;est pas ton boîtier : c&#x27;est la lumière. Cinq réflexes pour la lire et choisir ton heure, du matin doré au contre-jour.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f14.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f14.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Fiche réflexe 13 · Balance des blancs : le réglage expliqué simplement aux débutants</title>
     <link>https://rideaunoir.fr/fiche-balance-des-blancs.html</link>
