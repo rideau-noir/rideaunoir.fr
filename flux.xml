@@ -6,7 +6,16 @@
   <atom:link href="https://rideaunoir.fr/flux.xml" rel="self" type="application/rss+xml"/>
   <description>Une notion photo à la fois, sur de vraies photos : chaque nouvelle fiche réflexe gratuite du cours f/LAB.</description>
   <language>fr</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Fiche réflexe 16 · Photo de paysage animalier : montrer l&#x27;animal dans son milieu (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-paysage-animalier.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-paysage-animalier.html</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Tes photos d&#x27;animaux se ressemblent toutes ? Montre où il vit. Cinq réflexes pour raconter l&#x27;animal et son milieu.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f16.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f16.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Fiche réflexe 15 · Portrait animalier : l&#x27;œil net, le fond flou, le regard (débutants)</title>
     <link>https://rideaunoir.fr/fiche-portrait-animalier.html</link>
