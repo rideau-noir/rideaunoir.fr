@@ -6,7 +6,16 @@
   <atom:link href="https://rideaunoir.fr/flux.xml" rel="self" type="application/rss+xml"/>
   <description>Une notion photo à la fois, sur de vraies photos : chaque nouvelle fiche réflexe gratuite du cours f/LAB.</description>
   <language>fr</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Fiche réflexe 17 · Photo en faible lumière : aube, crépuscule et nuit (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-photo-faible-lumiere.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-photo-faible-lumiere.html</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Trop sombre pour tes photos ? Monte les ISO. Cinq réflexes pour l&#x27;aube, le crépuscule et la nuit, sans flou ni flash.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f17.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f17.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Fiche réflexe 16 · Photo de paysage animalier : montrer l&#x27;animal dans son milieu (débutants)</title>
     <link>https://rideaunoir.fr/fiche-paysage-animalier.html</link>
