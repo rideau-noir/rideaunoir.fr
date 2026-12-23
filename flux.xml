@@ -6,7 +6,52 @@
   <atom:link href="https://rideaunoir.fr/flux.xml" rel="self" type="application/rss+xml"/>
   <description>Une notion photo à la fois, sur de vraies photos : chaque nouvelle fiche réflexe gratuite du cours f/LAB.</description>
   <language>fr</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Fiche réflexe 24 · Trier ses photos dans Lightroom : N, C, P, X, la méthode (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-trier-photos-lightroom.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-trier-photos-lightroom.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Des dizaines de photos presque pareilles ? Une méthode simple pour garder les bonnes.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f24.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f24.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 23 · Importer ses photos dans Lightroom : les 5 réglages à vérifier (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-importer-photos-lightroom.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-importer-photos-lightroom.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Ta carte est pleine ? Cinq réglages à vérifier avant de cliquer sur Importer.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f23.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f23.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 22 · Photos disparues de Lightroom ? Comprendre le catalogue (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-catalogue-lightroom.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-catalogue-lightroom.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Tes photos ont disparu de Lightroom ? Elles ne sont pas perdues : le catalogue a seulement perdu leur adresse.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f22.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f22.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 21 · Dans quel ordre retoucher une photo ? Les 8 étapes dans Lightroom (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-ordre-retouche-photo.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-ordre-retouche-photo.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Tu retouches au hasard ? Voici l&#x27;ordre : 8 étapes, du global au local.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f21.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f21.jpg" medium="image" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Fiche réflexe 18 · Photo d&#x27;action : figer un oiseau en vol (débutants)</title>
+    <link>https://rideaunoir.fr/fiche-photo-action-oiseau-en-vol.html</link>
+    <guid isPermaLink="true">https://rideaunoir.fr/fiche-photo-action-oiseau-en-vol.html</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Tes oiseaux en vol sont flous ? La vitesse d&#x27;abord. Cinq réflexes pour figer un envol, une course, un battement d&#x27;ailes.</description>
+    <enclosure url="https://rideaunoir.fr/img/fiches/f18.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://rideaunoir.fr/img/fiches/f18.jpg" medium="image" type="image/jpeg"/>
+  </item>
   <item>
     <title>Fiche réflexe 17 · Photo en faible lumière : aube, crépuscule et nuit (débutants)</title>
     <link>https://rideaunoir.fr/fiche-photo-faible-lumiere.html</link>

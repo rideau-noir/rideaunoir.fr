@@ -100,6 +100,13 @@ nav .insta { font-family: var(--mono); font-size: 13px; color: var(--cyan); bord
 /* ---- fiches */
 .grille-fiches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 24px; }
 .grille-fiches.large { grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); margin-bottom: 32px; }
+/* deux séries : prise de vue / Lightroom */
+.series { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 48px; }
+.series a { display: flex; flex-direction: column; gap: 6px; padding: 20px 24px; color: #C9D6DF; text-decoration: none; background: var(--nuit2); border: 1.5px solid var(--cyan); border-radius: 4px; }
+.series a:hover, .series a:focus-visible { background: rgba(0, 229, 255, .1); }
+.series strong { font: 700 30px/1.1 var(--titre); text-transform: uppercase; color: var(--cyan); }
+.serie { scroll-margin-top: 90px; }
+@media (max-width: 560px) { .series { gap: 10px; } .series a { padding: 14px; } .series strong { font-size: 23px; } .series span { font-size: 14px; } }
 .fiche { display: block; text-decoration: none; background: var(--nuit2); border: 1px solid rgba(0, 229, 255, .18); border-radius: 4px; overflow: hidden; transition: border-color .2s, transform .2s; }
 .fiche:hover { border-color: var(--cyan); transform: translateY(-3px); }
 .fiche img { aspect-ratio: 4/5; object-fit: cover; width: 100%; }
